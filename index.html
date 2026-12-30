@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>落日重拳 Ⅲ · 巅峰对决 | 在线试玩与下载</title>
+<meta name="theme-color" content="#100f1b">
+<meta name="description" content="从落日港湾打到终界祭坛，选一名拳手和朋友同屏对战，或并肩挑战首领。18 名拳手，10 座擂台，16 种玩法。浏览器直接开战，支持 Windows 离线游玩。">
+<meta property="og:title" content="落日重拳 Ⅲ · 巅峰对决">
+<meta property="og:description" content="同屏来一局？选好你的拳手，单挑、组队，或并肩讨伐首领。">
+<meta property="og:url" content="https://rh-rx.github.io/sunset-brawl-3/">
+<meta property="og:image" content="https://rh-rx.github.io/sunset-brawl-3/media/poster.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23100f1b'/%3E%3Cpath d='M9 6h5L8 26H3zm8 0h5l-6 20h-5zm8 0h5l-6 20h-5z' fill='%23ffbe22'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--ink:#100f1b;--bright:#fff9ea;--gold:#ffca3a;--muted:#c7c5d5;--line:#373449;--slant:skewX(-10deg)}
+*{box-sizing:border-box}
+body{font:16px/1.65 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;margin:0;color:var(--bright);background:var(--ink)}
+a{color:inherit;text-decoration:none}a:hover,summary:hover{color:var(--gold)}
+:focus-visible{outline:3px solid #70edfb;outline-offset:5px}
+img{display:block;width:100%;height:auto}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+.wrap{width:min(1160px,89%);margin:auto}
+header{position:relative;z-index:1;background:#0c0b15;border-bottom:1px solid #fff2}
+header .wrap,nav,.brand,footer .wrap,footer nav{display:flex;align-items:center}
+header .wrap,footer .wrap{justify-content:space-between;min-height:64px}
+.brand{gap:12px;font:italic 900 18px/1 Impact,"Arial Black",sans-serif;letter-spacing:1.5px;white-space:nowrap}
+.brand:before,h2:before{content:"";display:inline-block;width:25px;height:1.16em;transform:skewX(-16deg);background:repeating-linear-gradient(90deg,var(--gold) 0 5px,transparent 5px 10px)}
+nav{gap:clamp(20px,3vw,50px);font-size:15px;font-weight:bold}
+.intro{isolation:isolate;position:relative;text-align:center;height:clamp(590px,52vw,1020px);overflow:hidden}
+.intro::before,.intro::after{content:"";position:absolute;inset:0;z-index:-1}
+.intro::before{background:url(media/poster.webp) center 15% / cover no-repeat}
+.intro::after{background:linear-gradient(#0d081f29,transparent 25%,transparent 49%,#100f1be6 92%,var(--ink)),radial-gradient(ellipse at center,transparent 55%,#100a214f)}
+h1{position:absolute;left:50%;top:14%;transform:translateX(-50%);width:clamp(430px,41vw,810px)}
+.title{position:relative;display:flex;align-items:center;transform:rotate(-4deg);filter:drop-shadow(0 9px 1px #0a0912a8)}
+.title img{width:87%}
+.title svg{width:18%;position:absolute;right:0;top:0}
+.subtitle{display:flex;gap:4%;align-items:center;justify-content:center;transform:var(--slant);font-size:clamp(22px,2vw,42px);line-height:1.15;font-weight:1000;letter-spacing:.46em;text-shadow:0 3px 0 #0a0715,0 0 7px #090716,0 0 16px #090716;padding-left:.46em;margin-top:2%}
+.subtitle:before,.subtitle:after{content:"";height:3px;width:14%;background:linear-gradient(to right,transparent,#ffef96);filter:drop-shadow(0 1px 1px #590d25)}
+.subtitle:after{transform:scaleX(-1)}
+.action{position:absolute;left:0;right:0;top:59%}
+.buttons{display:flex;justify-content:center;gap:16px;padding:0 16px}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-width:10.1em;background:#13101eed;border:2px solid #fff2dc;box-shadow:0 5px 0 #100b1b,0 8px 18px #0f061b6e;color:var(--bright);transform:var(--slant);padding:.7em 1.15em;font-weight:900;font-size:clamp(19px,1.55vw,28px);line-height:1.25;letter-spacing:.04em;transition:transform .18s,border-color .18s,color .18s}
+.btn svg{width:1.1em;height:1.1em;transform:skewX(10deg)}
+.primary{color:#150e18;border-color:var(--gold);background:linear-gradient(105deg,#ffab1e,#ffdf54);box-shadow:0 5px #ba361a,0 10px 20px #0f061b80}
+.btn:hover{border-color:var(--gold);transform:translateY(-3px) var(--slant)}
+.primary:hover{background:#ffdf60;color:#170e18;border-color:#fff5a7}
+.btn:active{transform:translateY(2px) var(--slant)}
+.action p{font-size:clamp(14px,1vw,18px);font-weight:600;margin-top:19px;text-shadow:0 1px 4px #000,0 0 8px #000}
+.facts{position:absolute;bottom:5%;left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.facts div{display:flex;flex-direction:row-reverse;align-items:center;gap:.55em;justify-content:center;position:relative;padding:0 clamp(22px,3vw,58px)}
+.facts div+div:before{content:"";position:absolute;left:0;width:1px;height:80%;background:#fff6;transform:skewX(-15deg)}
+.facts dd{font:italic 900 clamp(28px,2.9vw,60px)/1 Impact,"Arial Black",sans-serif;color:var(--gold)}
+.facts dt{font-weight:700;font-size:clamp(15px,1.2vw,22px)}
+section.wrap{padding:58px 0 68px}
+section.wrap+section{border-top:1px solid var(--line)}
+h2{display:flex;gap:18px;align-items:center;font-size:clamp(24px,2.4vw,36px);font-weight:900;line-height:1.2;margin-bottom:32px;letter-spacing:.04em}
+h2:before{height:.87em;flex:none;margin-left:4px}
+h2 small{font:italic bold 14px/1 Impact,"Arial Black",sans-serif;letter-spacing:.14em;color:#a29eb8}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.shot{display:block;position:relative;border:1px solid #534c6b;overflow:hidden;box-shadow:0 6px 0 #070611}
+.shot img{transition:transform .3s}
+.shot:hover{border-color:var(--gold)}
+.shot:hover img{transform:scale(1.035)}
+.shot:after{content:"↗";display:grid;place-items:center;position:absolute;bottom:0;right:0;color:var(--bright);background:#060514d1;font:900 20px/1 Arial;padding:5px 8px}
+.shot:hover:after{color:var(--gold)}
+h3{font-size:21px;margin:20px 0 6px;font-weight:900}
+h3 span{font:italic bold 18px Impact,"Arial Black",sans-serif;color:var(--gold);margin-right:12px}
+figcaption p,.guide p,details p{color:var(--muted);line-height:1.9}
+.guide{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(32px,6vw,100px);align-items:start}
+.guide p+p{margin-top:14px}
+kbd{font:600 14px/1.5 Consolas,monospace;background:#2a273a;border:1px solid #4e4b61;border-bottom-width:3px;border-radius:4px;display:inline-block;min-width:1.8em;text-align:center;padding:0 .35em;color:var(--bright);white-space:nowrap}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:15px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--gold);background:#211e30}
+summary{font-size:18px;font-weight:700;cursor:pointer;padding:18px 2px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--gold);font:22px/1.3 Arial}
+details[open]>summary:after{content:"−"}
+details{border-bottom:1px solid var(--line)}
+details p{padding:0 0 20px}
+details a,footer a{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+footer{background:#0b0a13;padding:16px 0;color:#bdb8d1;font:600 13px/1.5 system-ui,sans-serif;letter-spacing:.03em}
+footer nav{font-size:14px;gap:22px}
+dialog{border:1px solid #5f5973;background:#151221;color:var(--bright);padding:0;width:min(95vw,140svh,1280px)}
+dialog::backdrop{background:#04030ee6}
+dialog form{display:flex;align-items:center;padding:6px 12px;justify-content:space-between}
+dialog button{padding:8px 12px;font:inherit;cursor:pointer;border:0;color:var(--gold);background:transparent}
+@media(max-width:970px){
+  .intro{height:590px}
+  .intro::before{background-size:110% auto;background-position:center top}
+  .intro::after{background:linear-gradient(transparent 26%,#100f1b24 44%,var(--ink) min(61vw,100%))}
+  h1{top:17%;width:45vw}
+  .action{top:56%}
+  .facts{bottom:6%}
+  .guide{grid-template-columns:1fr;gap:22px}
+  .shots{gap:16px}
+  figcaption p{font-size:15px}
+}
+@media(max-width:750px){
+  .wrap{width:90%}
+  header .wrap{min-height:55px}
+  .brand{font-size:14px;gap:8px;letter-spacing:1px}
+  .brand:before{width:19px;background-size:auto;background:repeating-linear-gradient(90deg,var(--gold) 0 4px,transparent 4px 8px)}
+  header nav{font-size:14px;gap:16px}
+  header nav a:first-child{display:none}
+  .intro{height:calc(56vw + 240px)}
+  .intro::before{background-size:108% auto}
+  .intro::after{background:linear-gradient(transparent 26vw,#100f1b90 46vw,var(--ink) 60vw)}
+  h1{top:27vw;width:70vw}
+  .subtitle{font-size:clamp(18px,4vw,25px)}
+  .action{top:calc(56vw + 24px)}
+  .action p{font-size:14px}
+  .buttons{gap:12px}
+  .btn{font-size:clamp(15px,3.8vw,19px);min-width:0;width:min(41.5vw,190px);gap:6px;padding:14px 4px}
+  .facts{width:94%;bottom:10px}
+  .facts div{width:25%;flex-direction:column-reverse;gap:5px;padding:0}
+  .facts div+div:before{height:64%}
+  .facts dd{font-size:28px}
+  .facts dt{font-size:14px}
+  section.wrap{padding:42px 0}
+  h2{margin-bottom:24px;gap:14px}
+  h2 small{font-size:12px}
+  .shots{grid-template-columns:1fr;gap:28px}
+  h3{margin:12px 0 2px;font-size:19px}
+  summary{font-size:16px}
+  .guide p,details p{font-size:15px}
+  th,td{padding:10px 5px;font-size:14px}
+  kbd{font-size:13px}
+  footer .wrap{flex-direction:column;gap:12px;min-height:0}
+}
+@media(max-width:385px){
+  header nav{gap:10px;font-size:13px}
+  .brand{font-size:12px}
+  .btn{font-size:14px}
+  .action p,.facts dt{font-size:13px}
+  td,th{font-size:13px;padding:9px 2px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="./" aria-label="落日重拳首页">SUNSET BRAWL</a>
+  <nav aria-label="页面导航"><a href="#gallery">实机画面</a><a href="#controls">操作指南</a><a href="#offline">离线说明</a></nav>
+</div></header>
+<main>
+  <section class="intro" aria-label="试玩与下载">
+    <h1>
+      <span class="title">
+        <img src="media/logo.webp" width="1250" height="417" fetchpriority="high" alt="落日重拳">
+        <svg viewBox="0 0 108 153" role="img" aria-label="Ⅲ">
+          <defs><linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff2a6"/><stop offset=".26" stop-color="#ffb611"/><stop offset=".73" stop-color="#ef3e0c"/><stop offset="1" stop-color="#bc0300"/></linearGradient></defs>
+          <path fill="url(#flame)" stroke="#09071a" stroke-width="6" stroke-linejoin="round" d="M32 25 56 20 12 143 5 144Z M56 18 79 12 37 146 27 148Z M80 11 105 5 60 149 52 147Z"/>
+        </svg>
+      </span>
+      <span class="subtitle">巅峰对决</span>
+    </h1>
+    <div class="action">
+      <div class="buttons">
+        <a class="btn primary" href="./play/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2.5 22 12 5 21.5Z" fill="currentColor"/></svg>立即开战</a>
+        <a class="btn" href="https://github.com/rh-rx/sunset-brawl-3/releases/latest/download/Sunset-Brawl-III-Windows.zip"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>下载免安装版</a>
+      </div>
+      <p>浏览器直接玩　·　Windows 可离线玩</p>
+    </div>
+    <dl class="facts">
+      <div><dt>名拳手</dt><dd>18</dd></div><div><dt>座擂台</dt><dd>10</dd></div><div><dt>种玩法</dt><dd>16</dd></div><div><dt>人同屏</dt><dd>1–2</dd></div>
+    </dl>
+  </section>
+  <section class="wrap" id="gallery">
+    <h2>实机画面 <small lang="en">IN GAME</small></h2>
+    <div class="shots">
+      <figure>
+        <a class="shot" href="media/versus.webp" aria-label="放大双人对战画面"><img width="1280" height="720" loading="lazy" src="media/versus.webp" alt="落日港湾，烈的火焰重拳命中凯"></a>
+        <figcaption><h3><span>01</span>双人对战</h3><p>共用一台电脑，选好拳手就能单挑。想打小队赛？各选三人，随时换将或呼叫援助。</p></figcaption>
+      </figure>
+      <figure>
+        <a class="shot" href="media/trials.webp" aria-label="放大拳手试炼画面"><img width="1280" height="720" loading="lazy" src="media/trials.webp" alt="雪山湖畔，霜翎用冰晶箭冻结对手"></a>
+        <figcaption><h3><span>02</span>拳手试炼</h3><p>每名拳手都有五项试炼。前四项可以按 B 看慢动作示范，最后一项要用指定必杀命中对手并取胜。</p></figcaption>
+      </figure>
+      <figure>
+        <a class="shot" href="media/co-op.webp" aria-label="放大双人讨伐画面"><img width="1280" height="720" loading="lazy" src="media/co-op.webp" alt="两名玩家联手迎战首领界王"></a>
+        <figcaption><h3><span>03</span>双人讨伐</h3><p>和朋友并肩挑战三位首领。队友倒地后，靠近并按住援助键一秒就能救起，每场只有一次机会。</p></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="wrap" id="controls">
+    <div class="guide">
+      <div>
+        <h2>操作指南 <small lang="en">CONTROLS</small></h2>
+        <p>第一局试试「自由练习」。选烈，再选一名陪练。靠近对手，按住 <kbd>J</kbd> 连打。能量满时按 <kbd>U</kbd>，打出焚天百裂拳。</p>
+        <p>背向对手移动能防守，连按两次前进可冲刺。按 <kbd>H</kbd> 查看出招表，按 <kbd>Esc</kbd> 暂停。</p>
+        <p>在「游戏设置」里可以改键，也能关闭闪光和镜头震动。支持标准手柄，手机建议横屏用触控按钮操作 1P。</p>
+      </div>
+      <table aria-label="默认键盘操作">
+        <thead><tr><th>动作</th><th>1P</th><th>2P</th></tr></thead>
+        <tbody>
+          <tr><td>左右移动</td><td>A / D</td><td>← / →</td></tr>
+          <tr><td>跳跃 / 蹲下</td><td>W / S</td><td>↑ / ↓</td></tr>
+          <tr><td>轻拳 / 重踢 / 投技</td><td>J / K / L</td><td>1 / 2 / 3</td></tr>
+          <tr><td>专属技 Ⅰ / Ⅱ</td><td>I / O</td><td>4 / 5</td></tr>
+          <tr><td>必杀 / 觉醒必杀</td><td>U / S + U</td><td>0 / ↓ + 0</td></tr>
+          <tr><td>闪避 / 爆气</td><td>左 Shift / P</td><td>6 / 7</td></tr>
+          <tr><td>换将 / 援助</td><td>Q / E</td><td>8 / 9</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="wrap" id="offline">
+    <h2>游玩与下载 <small lang="en">FAQ</small></h2>
+    <details open><summary>下载后怎么离线玩？</summary>
+      <p>在 Windows 电脑上<a href="https://github.com/rh-rx/sunset-brawl-3/releases/latest/download/Sunset-Brawl-III-Windows.zip">下载免安装版</a>，完整解压后双击「落日重拳3.exe」。启动器会调用本机的 Edge 或 Chrome。启动器未签名，如果电脑限制运行，可直接用浏览器打开包内的「落日重拳3-巅峰对决.html」。</p>
+      <p>也可以<a href="https://github.com/rh-rx/sunset-brawl-3/releases/latest/download/Sunset-Brawl-III-Offline.html">只下载离线 HTML</a>，保存到电脑后用 Edge 或 Chrome 打开。<a href="https://github.com/rh-rx/sunset-brawl-3/releases/latest/download/SHA256SUMS.txt">下载 SHA-256 校验值</a></p>
+    </details>
+    <details><summary>能和朋友远程对战吗？</summary>
+      <p>双人对战和双人讨伐需要在同一台电脑上玩，本版不支持联网匹配。想给朋友看一场精彩对局，可以在结算时点「导出录像」，让朋友在同一版本的「训练与回看」里导入。</p>
+    </details>
+    <details><summary>网页版和离线版怎么同步进度？</summary>
+      <p>存档保存在当前浏览器中。换设备、换浏览器或切换版本前，先在「游戏设置」里导出存档，再到另一端导入。确认导入会替换该端已有的进度和设置。</p>
+    </details>
+  </section>
+</main>
+<footer><div class="wrap"><span>SUNSET BRAWL III　/　v3.0.0</span><nav aria-label="更多链接"><a href="./play/">立即开战</a><a href="https://github.com/rh-rx/sunset-brawl-3/releases">版本记录 ↗</a></nav></div></footer>
+<dialog aria-labelledby="shot-name"><img alt="" width="1280" height="720"><form method="dialog"><strong id="shot-name"></strong><button autofocus>关闭 ×</button></form></dialog>
+<script>
+const box=document.querySelector('dialog');
+if(box.showModal){
+  document.querySelectorAll('.shot').forEach(link=>link.addEventListener('click',e=>{
+    if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey||e.button!==0)return;
+    e.preventDefault();
+    const img=box.querySelector('img');
+    img.src=link.href;
+    img.alt=link.querySelector('img').alt;
+    box.querySelector('strong').textContent=link.parentElement.querySelector('h3').lastChild.textContent;
+    box.showModal();
+  }));
+  box.addEventListener('click',e=>{if(e.target===box)box.close()});
+}
+</script>
+</body>
+</html>
