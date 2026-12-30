@@ -135,6 +135,23 @@ dialog button{padding:8px 12px;font:inherit;cursor:pointer;border:0;color:var(--
   .action p,.facts dt{font-size:13px}
   td,th{font-size:13px;padding:9px 2px}
 }
+@media(orientation:landscape) and (min-width:480px) and (max-height:550px){
+  header .wrap{min-height:42px}
+  .brand{font-size:14px}
+  header nav{font-size:13px;gap:16px}
+  .intro{height:max(326px,calc(100vh - 43px));height:max(326px,calc(100svh - 43px))}
+  .intro::before{background-size:cover;background-position:center 20%}
+  .intro::after{background:linear-gradient(transparent 40%,#100f1b45 62%,#100f1bea 97%,var(--ink))}
+  h1{width:min(44vw,87vh);top:8%}
+  .subtitle{font-size:clamp(15px,4.8vh,23px)}
+  .action{top:52%}
+  .btn{min-width:0;width:clamp(158px,24vw,205px);padding:11px 6px;font-size:clamp(15px,4.2vh,20px)}
+  .action p{margin-top:12px;font-size:13px}
+  .facts{bottom:5%;width:min(92%,720px)}
+  .facts div{width:25%;padding:0;gap:6px;flex-direction:row-reverse}
+  .facts dd{font-size:clamp(21px,6vh,26px)}
+  .facts dt{font-size:13px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
