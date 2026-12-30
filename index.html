@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>落日重拳 Ⅲ · 巅峰对决 | 在线试玩与下载</title>
+<title>落日重拳 Ⅲ · 巅峰对决 | 好友联机、在线试玩与下载</title>
 <meta name="theme-color" content="#100f1b">
-<meta name="description" content="从落日港湾打到终界祭坛，选一名拳手和朋友同屏对战，或并肩挑战首领。18 名拳手，10 座擂台，16 种玩法。浏览器直接开战，支持 Windows 离线游玩。">
+<meta name="description" content="开个房间，把 8 位房间号发给朋友，来一场 1 对 1 格斗。18 名拳手，10 座擂台，还可同屏组队挑战首领。浏览器直接玩，支持 Windows 离线游玩。">
 <meta property="og:title" content="落日重拳 Ⅲ · 巅峰对决">
-<meta property="og:description" content="同屏来一局？选好你的拳手，单挑、组队，或并肩讨伐首领。">
+<meta property="og:description" content="选好你的拳手，发个房间号，和朋友在线过两招。也能同屏组队，一起挑战首领。">
 <meta property="og:url" content="https://rh-rx.github.io/sunset-brawl-3/">
 <meta property="og:image" content="https://rh-rx.github.io/sunset-brawl-3/media/poster.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23100f1b'/%3E%3Cpath d='M9 6h5L8 26H3zm8 0h5l-6 20h-5zm8 0h5l-6 20h-5z' fill='%23ffbe22'/%3E%3C/svg%3E">
@@ -42,6 +42,8 @@ h1{position:absolute;left:50%;top:14%;transform:translateX(-50%);width:clamp(430
 .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-width:10.1em;background:#13101eed;border:2px solid #fff2dc;box-shadow:0 5px 0 #100b1b,0 8px 18px #0f061b6e;color:var(--bright);transform:var(--slant);padding:.7em 1.15em;font-weight:900;font-size:clamp(19px,1.55vw,28px);line-height:1.25;letter-spacing:.04em;transition:transform .18s,border-color .18s,color .18s}
 .btn svg{width:1.1em;height:1.1em;transform:skewX(10deg)}
 .primary{color:#150e18;border-color:var(--gold);background:linear-gradient(105deg,#ffab1e,#ffdf54);box-shadow:0 5px #ba361a,0 10px 20px #0f061b80}
+.rooms{border-color:#77f2ec;background:linear-gradient(110deg,#0a3745,#122441);color:#e6fffe}
+.rooms svg{color:#77f2ec}
 .btn:hover{border-color:var(--gold);transform:translateY(-3px) var(--slant)}
 .primary:hover{background:#ffdf60;color:#170e18;border-color:#fff5a7}
 .btn:active{transform:translateY(2px) var(--slant)}
@@ -152,6 +154,19 @@ dialog button{padding:8px 12px;font:inherit;cursor:pointer;border:0;color:var(--
   .facts dd{font-size:clamp(21px,6vh,26px)}
   .facts dt{font-size:13px}
 }
+@media(max-width:750px){
+  .btn{width:min(29vw,190px)}
+}
+@media(max-width:560px) and (orientation:portrait){
+  .buttons{display:grid;grid-template-columns:1fr 1fr;width:min(96vw,435px);margin:auto;padding:0 10px;gap:14px 10px}
+  .btn{width:100%;padding:12px 2px}
+  .download{grid-column:1/-1;justify-self:center;width:auto;padding:5px 16px;border:0;background:none;box-shadow:none;font-size:14px}
+  .action p{display:none}
+}
+@media(max-width:600px) and (orientation:landscape){
+  .buttons{gap:8px;padding:0 8px}
+  .btn{font-size:clamp(12px,2.65vw,15px);width:30vw;gap:4px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -175,12 +190,13 @@ dialog button{padding:8px 12px;font:inherit;cursor:pointer;border:0;color:var(--
     <div class="action">
       <div class="buttons">
         <a class="btn primary" href="./play/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2.5 22 12 5 21.5Z" fill="currentColor"/></svg>立即开战</a>
-        <a class="btn" href="https://github.com/rh-rx/sunset-brawl-3/releases/latest/download/Sunset-Brawl-III-Windows.zip"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>下载免安装版</a>
+        <a class="btn rooms" href="./play/#rooms"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M16 3.3a4 4 0 0 1 0 7.4M18 13.5a6 6 0 0 1 4 5.5v2"/></svg>联机对战</a>
+        <a class="btn download" href="https://github.com/rh-rx/sunset-brawl-3/releases/latest/download/Sunset-Brawl-III-Windows.zip"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 15v6h18v-6" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>下载免安装版</a>
       </div>
-      <p>浏览器直接玩　·　Windows 可离线玩</p>
+      <p>发个房间号，和朋友单挑　·　无需注册</p>
     </div>
     <dl class="facts">
-      <div><dt>名拳手</dt><dd>18</dd></div><div><dt>座擂台</dt><dd>10</dd></div><div><dt>种玩法</dt><dd>16</dd></div><div><dt>人同屏</dt><dd>1–2</dd></div>
+      <div><dt>名拳手</dt><dd>18</dd></div><div><dt>座擂台</dt><dd>10</dd></div><div><dt>好友联机</dt><dd>1v1</dd></div><div><dt>人同屏</dt><dd>1–2</dd></div>
     </dl>
   </section>
   <section class="wrap" id="gallery">
@@ -205,7 +221,8 @@ dialog button{padding:8px 12px;font:inherit;cursor:pointer;border:0;color:var(--
       <div>
         <h2>操作指南 <small lang="en">CONTROLS</small></h2>
         <p>第一局试试「自由练习」。选烈，再选一名陪练。靠近对手，按住 <kbd>J</kbd> 连打。能量满时按 <kbd>U</kbd>，打出焚天百裂拳。</p>
-        <p>背向对手移动能防守，连按两次前进可冲刺。按 <kbd>H</kbd> 查看出招表，按 <kbd>Esc</kbd> 暂停。</p>
+        <p>背向对手移动能防守，连按两次前进可冲刺。本地对战中按 <kbd>H</kbd> 查看出招表，按 <kbd>Esc</kbd> 暂停。</p>
+        <p><strong>联机时两人都用各自的 1P 键位。</strong> 房主在左边，好友在右边。联机对局不能单方面暂停。</p>
         <p>在「游戏设置」里可以改键，也能关闭闪光和镜头震动。支持标准手柄，手机建议横屏用触控按钮操作 1P。</p>
       </div>
       <table aria-label="默认键盘操作">
@@ -224,19 +241,25 @@ dialog button{padding:8px 12px;font:inherit;cursor:pointer;border:0;color:var(--
   </section>
   <section class="wrap" id="offline">
     <h2>游玩与下载 <small lang="en">FAQ</small></h2>
+    <details open><summary>怎么和朋友联机？</summary>
+      <p>打开<a href="./play/#rooms">联机对战</a>，一人创建房间，把 8 位房间号或邀请链接私发给朋友。另一人输入房间号，再点「加入房间」。邀请链接会自动填好号码。</p>
+      <p>各自选好拳手，由房主选擂台。两人都点「准备开战」就自动开打，单局限时 99 秒。结算后再次准备，就能再来一局。三人小队和双人讨伐仍需同屏游玩。</p>
+    </details>
+    <details><summary>为什么进不了房间？</summary>
+      <p>请确认房主还在房间里，双方都使用最新版，并保持游戏在前台。部分校园网、公司网络或路由器可能限制直连，试试换到手机热点再建房。</p>
+      <p>创建或加入房间时，游戏通过 PeerJS Cloud 协助建立 WebRTC 连接。对方可能看到你的 IP 地址，请只邀请信任的朋友。游戏不会使用摄像头或麦克风。</p>
+    </details>
     <details open><summary>下载后怎么离线玩？</summary>
       <p>在 Windows 电脑上<a href="https://github.com/rh-rx/sunset-brawl-3/releases/latest/download/Sunset-Brawl-III-Windows.zip">下载免安装版</a>，完整解压后双击「落日重拳3.exe」。启动器会调用本机的 Edge 或 Chrome。启动器未签名，如果电脑限制运行，可直接用浏览器打开包内的「落日重拳3-巅峰对决.html」。</p>
       <p>也可以<a href="https://github.com/rh-rx/sunset-brawl-3/releases/latest/download/Sunset-Brawl-III-Offline.html">只下载离线 HTML</a>，保存到电脑后用 Edge 或 Chrome 打开。<a href="https://github.com/rh-rx/sunset-brawl-3/releases/latest/download/SHA256SUMS.txt">下载 SHA-256 校验值</a></p>
-    </details>
-    <details><summary>能和朋友远程对战吗？</summary>
-      <p>双人对战和双人讨伐需要在同一台电脑上玩，本版不支持联网匹配。想给朋友看一场精彩对局，可以在结算时点「导出录像」，让朋友在同一版本的「训练与回看」里导入。</p>
+      <p>两个下载版本都保留了 16 种本地玩法，断网也能玩。要和朋友远程单挑，请联网后在游戏首页点「联机对战」。</p>
     </details>
     <details><summary>网页版和离线版怎么同步进度？</summary>
       <p>存档保存在当前浏览器中。换设备、换浏览器或切换版本前，先在「游戏设置」里导出存档，再到另一端导入。确认导入会替换该端已有的进度和设置。</p>
     </details>
   </section>
 </main>
-<footer><div class="wrap"><span>SUNSET BRAWL III　/　v3.0.0</span><nav aria-label="更多链接"><a href="./play/">立即开战</a><a href="https://github.com/rh-rx/sunset-brawl-3/releases">版本记录 ↗</a></nav></div></footer>
+<footer><div class="wrap"><span>SUNSET BRAWL III　/　v3.1.0</span><nav aria-label="更多链接"><a href="./play/">立即开战</a><a href="./play/#rooms">联机对战</a><a href="https://github.com/rh-rx/sunset-brawl-3/releases">版本记录 ↗</a></nav></div></footer>
 <dialog aria-labelledby="shot-name"><img alt="" width="1280" height="720"><form method="dialog"><strong id="shot-name"></strong><button autofocus>关闭 ×</button></form></dialog>
 <script>
 const box=document.querySelector('dialog');
